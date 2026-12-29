@@ -1,0 +1,178 @@
+{
+  "bell": {
+    "title": "Exchange bell",
+    "about": "A brass bell in a wooden frame. A listing, an opening, good news.",
+    "words": "bell exchange stock market listing ipo opening announce ring trading",
+    "width": 932,
+    "height": 1000,
+    "hash": "f78d44fb43b67319bc28319792407bb81b1c69359087f27f044490ae880b224d"
+  },
+  "bicycle": {
+    "title": "Bicycle with sacks",
+    "about": "A bicycle loaded with sacks. Going from door to door, starting small.",
+    "words": "bicycle cycle delivery door sell travel humble village start small",
+    "width": 1000,
+    "height": 654,
+    "hash": "6163cddddbad4c80f907575c865ca3a676a18b4f7b778ddc05e222e4c309584a"
+  },
+  "coins": {
+    "title": "Coins and notes",
+    "about": "Stacks of coins and a tied bundle of notes. Money, capital, savings.",
+    "words": "coin money cash note capital saving wealth price rupee profit finance",
+    "width": 1000,
+    "height": 684,
+    "hash": "228c26f04695a8fa85503712b5bf3f0e9a51f9e79e79b34bce4c8a2c9b4426c2"
+  },
+  "exchange": {
+    "title": "Stock exchange",
+    "about": "A tower that rises from an old hall with columns. Where shares are traded.",
+    "words": "exchange stock market building share trading finance city mumbai tower",
+    "width": 612,
+    "height": 1000,
+    "hash": "b4de5992f95a2e40defce510adf67a05723b27b60163d9f86c042219b5916679"
+  },
+  "factory": {
+    "title": "Factory",
+    "about": "A brick factory with a chimney. Making things, industry, scale.",
+    "words": "factory industry manufacturing plant production build scale chimney work",
+    "width": 1000,
+    "height": 743,
+    "hash": "a9df2e8c218178ac59cb8ffc179c8fa5c8f9eb12884cb1a885933636260ef0d1"
+  },
+  "founder": {
+    "title": "Founder's chair",
+    "about": "A worn wooden office chair. Whoever builds the company.",
+    "words": "founder chair seat office owner builder start desk boss",
+    "width": 646,
+    "height": 1000,
+    "hash": "f800c92689577e2839ac003cc2b82abe8e096983ab32d475a2aab38ada084c04"
+  },
+  "handshake": {
+    "title": "Handshake",
+    "about": "A rolled sleeve and a suit shake hands. Partners, a deal.",
+    "words": "handshake partner deal agreement trust together investor founder hand",
+    "width": 1000,
+    "height": 423,
+    "hash": "30a200a432a342a18354c9f289e18fbe06ca7a8190960f3ce974d21cd34ba460"
+  },
+  "investor": {
+    "title": "Investor's armchair",
+    "about": "A deep leather armchair. Whoever puts the money in.",
+    "words": "investor chair armchair seat rich owner money comfort",
+    "width": 768,
+    "height": 1000,
+    "hash": "4c4c75dc61ccfb937e24d8696d89892da69372555540a7c16fe7b706de14d1de"
+  },
+  "ledger": {
+    "title": "Account book",
+    "about": "An open ledger with a pen. The books of a business.",
+    "words": "ledger book account accounting record write pen business balance",
+    "width": 1000,
+    "height": 635,
+    "hash": "fcb9ce8f13797e18c7ff478a5c6f83b7639b8d3de8b94c68e3b1cf382755570f"
+  },
+  "locked": {
+    "title": "Locked money",
+    "about": "A bundle of notes in chains and a padlock. Money that is stuck.",
+    "words": "locked money stuck chain debt loan padlock blocked payment owed",
+    "width": 1000,
+    "height": 657,
+    "hash": "5a3af995229bb6ed844e74c26e7f63f0c9b47cb853bcb3a8dd30125529468b97"
+  },
+  "machine": {
+    "title": "Sewing machine",
+    "about": "An old hand-turned sewing machine. Work made by hand.",
+    "words": "sewing machine tailor craft handmade cloth textile skill work",
+    "width": 1000,
+    "height": 656,
+    "hash": "6690610ae1a4a09a16718b38d68a8e3927e0f0bf4d0a7e3739df1bf5bf6ac31f"
+  },
+  "phone": {
+    "title": "Phone",
+    "about": "A phone with a dark screen. Anything digital.",
+    "words": "phone mobile screen app digital internet call technology",
+    "width": 484,
+    "height": 1000,
+    "hash": "c7f268f6dda390e502fa84ad243e95cf2ba97fb85d778c5fafae3e5ab6a3fe84"
+  },
+  "planting": {
+    "title": "Planting a coin",
+    "about": "A hand puts a coin into the ground. Investing.",
+    "words": "planting invest coin seed hand soil grow future start money",
+    "width": 932,
+    "height": 1000,
+    "hash": "65f48e814bc95281396947db9047f654043c4061a0735dce5143e9c175c653c3"
+  },
+  "pump": {
+    "title": "Petrol pump",
+    "about": "An old petrol pump. Fuel, oil, a first job.",
+    "words": "petrol pump fuel gas oil station energy job",
+    "width": 478,
+    "height": 1000,
+    "hash": "bdde5eb2b81a9e31d934f61017d6589ee218bcec614d7ba9fd773e575ec43041"
+  },
+  "sapling": {
+    "title": "Tree on coins",
+    "about": "A young tree grows out of coins. Growth.",
+    "words": "sapling tree plant growth grow coin money invest return wealth",
+    "width": 914,
+    "height": 1000,
+    "hash": "6530d02674e8b8680f9cae4f87c756673abde7d3be7f4394b9171ee6b8a8f1dc"
+  },
+  "school": {
+    "title": "School desk",
+    "about": "A school desk with books, a slate and a lantern. Learning, where someone began.",
+    "words": "school desk teacher lesson learn education study book lantern childhood",
+    "width": 840,
+    "height": 1000,
+    "hash": "4d6e029468a8fc138198f175d3ae284a5d74e898c06120243ba7f93d07e3644e"
+  },
+  "shed": {
+    "title": "First workshop",
+    "about": "A tin shed with a lathe inside. The first, small beginning.",
+    "words": "shed workshop garage start small beginning tool first humble",
+    "width": 1000,
+    "height": 507,
+    "hash": "f52f470ec0fc72740702a2de8957368dc630ca3b35c03bcc3b222d4e2171243f"
+  },
+  "ship": {
+    "title": "Container ship",
+    "about": "A loaded container ship. Trade between countries.",
+    "words": "ship container trade export import cargo global sea shipping",
+    "width": 1000,
+    "height": 404,
+    "hash": "9aa68f817f3d29500928b83cd3d374527bfa98b2af650308b386cd1e9a9c317d"
+  },
+  "shop": {
+    "title": "Cloth shop",
+    "about": "A small shop that sells cloth. A family business.",
+    "words": "shop store small business retail cloth market family sell trader",
+    "width": 1000,
+    "height": 833,
+    "hash": "37e041efdbb6cc14c19c661fe382aac6022534b508e90f3334f5c37bc62f82a2"
+  },
+  "suitcase": {
+    "title": "Trunk and bedding",
+    "about": "A tin trunk with rolled bedding. Leaving home.",
+    "words": "suitcase trunk travel leave home journey move migrate luggage",
+    "width": 1000,
+    "height": 673,
+    "hash": "69eb72496d7dafe682c0459a732c81886f30cb3986dc1d94e86b81989b73ed11"
+  },
+  "temple": {
+    "title": "Mahabodhi Temple",
+    "about": "The temple of Bodh Gaya in Bihar.",
+    "words": "temple bodh gaya bihar buddha india heritage history",
+    "width": 614,
+    "height": 1000,
+    "hash": "eed549a56b32a0151c4d70cc07860958fc08d5fc5997cb4b1b5d85c320998494"
+  },
+  "workers": {
+    "title": "Workers",
+    "about": "A row of people in helmets, from behind. Jobs, a team.",
+    "words": "worker job team people labour employment crew staff helmet together",
+    "width": 1000,
+    "height": 284,
+    "hash": "82520c97585e0c0fb38681f7a5c08cd454911966a230a1945fb51553e72ed694"
+  }
+}

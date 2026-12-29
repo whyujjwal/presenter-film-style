@@ -1,0 +1,8 @@
+[
+  { "piece": "s1", "chapter": 1 },
+  { "piece": "s2", "chapter": 2 },
+  { "piece": "s1", "chapter": 4 },
+  { "piece": "s2", "chapter": 5 },
+  { "piece": "s3", "chapter": 6 },
+  { "piece": "s4", "chapter": 8 }
+]

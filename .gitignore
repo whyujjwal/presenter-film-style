@@ -1,0 +1,10 @@
+.build/
+.venv/
+.DS_Store
+__pycache__/
+scripts/thumbnail/cut
+scripts/thumbnail/text
+/films/
+drawn/
+plates/
+/music/

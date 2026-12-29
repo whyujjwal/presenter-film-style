@@ -1,0 +1,2268 @@
+{
+ "cuts": [
+  {
+   "id": "file:recording-0-19-Pause",
+   "why": "pause",
+   "kept": true,
+   "node": "file:recording",
+   "start": 0,
+   "frames": 19
+  },
+  {
+   "id": "file:recording-421-9-Pause",
+   "why": "pause",
+   "kept": true,
+   "node": "file:recording",
+   "start": 421,
+   "frames": 9
+  },
+  {
+   "id": "file:recording-4357-30-Filler",
+   "why": "filler",
+   "kept": true,
+   "node": "file:recording",
+   "start": 4357,
+   "frames": 30
+  },
+  {
+   "id": "file:recording-6111-13-Filler",
+   "why": "filler",
+   "kept": true,
+   "node": "file:recording",
+   "start": 6111,
+   "frames": 13
+  },
+  {
+   "id": "file:recording-6784-9-Repeat",
+   "why": "repeat",
+   "kept": true,
+   "node": "file:recording",
+   "start": 6784,
+   "frames": 9
+  },
+  {
+   "id": "file:recording-17271-14-Repeat",
+   "why": "repeat",
+   "kept": true,
+   "node": "file:recording",
+   "start": 17271,
+   "frames": 14
+  },
+  {
+   "id": "file:recording-17356-10-Pause",
+   "why": "pause",
+   "kept": true,
+   "node": "file:recording",
+   "start": 17356,
+   "frames": 10
+  },
+  {
+   "id": "file:recording-17480-11-Repeat",
+   "why": "repeat",
+   "kept": true,
+   "node": "file:recording",
+   "start": 17480,
+   "frames": 11
+  },
+  {
+   "id": "file:recording-17575-11-Repeat",
+   "why": "repeat",
+   "kept": true,
+   "node": "file:recording",
+   "start": 17575,
+   "frames": 11
+  },
+  {
+   "id": "file:recording-17914-9-Pause",
+   "why": "pause",
+   "kept": true,
+   "node": "file:recording",
+   "start": 17914,
+   "frames": 9
+  },
+  {
+   "id": "file:recording-20624-47-Repeat",
+   "why": "repeat",
+   "kept": true,
+   "node": "file:recording",
+   "start": 20624,
+   "frames": 47
+  },
+  {
+   "id": "file:recording-21956-8-Repeat",
+   "why": "repeat",
+   "kept": true,
+   "node": "file:recording",
+   "start": 21956,
+   "frames": 8
+  },
+  {
+   "id": "file:recording-22591-17-Pause",
+   "why": "pause",
+   "kept": true,
+   "node": "file:recording",
+   "start": 22591,
+   "frames": 17
+  }
+ ],
+ "keys": [],
+ "look": "collage-room",
+ "clips": [
+  {
+   "id": "clip1",
+   "node": "file:recording",
+   "start": 0,
+   "frames": 22608
+  }
+ ],
+ "fixes": [
+  {
+   "node": "file:recording",
+   "word": 268,
+   "text": "Kursiyan"
+  },
+  {
+   "node": "file:recording",
+   "word": 535,
+   "text": "Survey"
+  },
+  {
+   "node": "file:recording",
+   "word": 605,
+   "text": "bikri"
+  },
+  {
+   "node": "file:recording",
+   "word": 620,
+   "text": "SIDBI"
+  },
+  {
+   "node": "file:recording",
+   "word": 623,
+   "text": "Survey"
+  },
+  {
+   "node": "file:recording",
+   "word": 983,
+   "text": "SME IPO"
+  },
+  {
+   "node": "file:recording",
+   "word": 1727,
+   "text": "Dhirubhai"
+  },
+  {
+   "node": "file:recording",
+   "word": 1767,
+   "text": "Karsan"
+  }
+ ],
+ "grade": null,
+ "music": null,
+ "shape": "16:9",
+ "shows": [
+  {
+   "id": "d1",
+   "from": {
+    "node": "file:recording",
+    "word": 24
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 42
+   },
+   "depth": "front",
+   "part": {
+    "part": "list",
+    "title": "सब क्या कहते हैं?",
+    "rows": [
+     {
+      "text": "Balance sheet समझ नहीं आती",
+      "mark": "cross"
+     },
+     {
+      "text": "Ratios याद नहीं रहते",
+      "mark": "cross"
+     },
+     {
+      "text": "हर कोई अलग बात बोलता है",
+      "mark": "cross"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 24
+    },
+    {
+     "node": "file:recording",
+     "word": 29
+    },
+    {
+     "node": "file:recording",
+     "word": 35
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "from": {
+    "node": "file:recording",
+    "word": 58
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 71
+   },
+   "depth": "front",
+   "part": {
+    "part": "chips",
+    "items": [
+     {
+      "text": "खुद company बनाई",
+      "icon": "flag"
+     },
+     {
+      "text": "उसे चलाया",
+      "icon": "gear"
+     },
+     {
+      "text": "उसे बड़ा किया",
+      "icon": "up"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 60
+    },
+    {
+     "node": "file:recording",
+     "word": 63
+    },
+    {
+     "node": "file:recording",
+     "word": 65
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "from": {
+    "node": "file:recording",
+    "word": 72
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 87
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "एक आदमी, 10 साल से",
+    "text": "कपड़ों की दुकान",
+    "close": "",
+    "items": [],
+    "motif": "shop"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 72
+    },
+    {
+     "node": "file:recording",
+     "word": 77
+    },
+    {
+     "node": "file:recording",
+     "word": 77
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "from": {
+    "node": "file:recording",
+    "word": 92
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 107
+   },
+   "depth": "front",
+   "part": {
+    "part": "word",
+    "text": "सिर्फ 5 minute",
+    "lead": "दुकान चल रही है या नहीं?"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 98
+    },
+    {
+     "node": "file:recording",
+     "word": 92
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "from": {
+    "node": "file:recording",
+    "word": 124
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 147
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "Company बनाना, company में invest करना:",
+    "text": "एक ही बात",
+    "close": "",
+    "items": [],
+    "motif": "factory"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 125
+    },
+    {
+     "node": "file:recording",
+     "word": 138
+    },
+    {
+     "node": "file:recording",
+     "word": 138
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "from": {
+    "node": "file:recording",
+    "word": 163
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 184
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "एक दिन आप में से किसी की company का",
+    "text": "IPO",
+    "close": "उसके shares मैं खुद खरीदूँ",
+    "items": [],
+    "motif": "bell"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 164
+    },
+    {
+     "node": "file:recording",
+     "word": 173
+    },
+    {
+     "node": "file:recording",
+     "word": 176
+    }
+   ]
+  },
+  {
+   "id": "d8",
+   "from": {
+    "node": "file:recording",
+    "word": 198
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 211
+   },
+   "depth": "full",
+   "part": {
+    "part": "media",
+    "source": {
+     "node": "file:footage-hyderabad",
+     "version": 1
+    },
+    "moving": true,
+    "from": 90,
+    "fit": "full",
+    "caption": "देश के कुछ numbers"
+   },
+   "cues": []
+  },
+  {
+   "id": "d9",
+   "from": {
+    "node": "file:recording",
+    "word": 229
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 243
+   },
+   "depth": "front",
+   "part": {
+    "part": "word",
+    "text": "अपनी company किस चीज़ की होगी?",
+    "lead": "सोचते रहिए"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 222
+    },
+    {
+     "node": "file:recording",
+     "word": 233
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "from": {
+    "node": "file:recording",
+    "word": 303
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 336
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "Founder पूछता है: loan लूँ या नहीं?",
+    "text": "कर्ज़",
+    "close": "Investor पूछता है: चुका पाएगी?",
+    "items": [],
+    "motif": "coins"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 303
+    },
+    {
+     "node": "file:recording",
+     "word": 303
+    },
+    {
+     "node": "file:recording",
+     "word": 317
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "from": {
+    "node": "file:recording",
+    "word": 422
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 437
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "business Udyam पर registered",
+    "text": "10 करोड़+",
+    "close": "",
+    "items": [],
+    "motif": "shop"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 426
+    },
+    {
+     "node": "file:recording",
+     "word": 427
+    },
+    {
+     "node": "file:recording",
+     "word": 427
+    }
+   ]
+  },
+  {
+   "id": "d17",
+   "from": {
+    "node": "file:recording",
+    "word": 451
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 472
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "dots",
+    "title": "Medium size तक कितने पहुँचे?",
+    "unit": "",
+    "points": [
+     {
+      "label": "medium size",
+      "value": 4
+     },
+     {
+      "label": "business",
+      "value": 10000
+     }
+    ],
+    "mark": 0
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 458
+    },
+    {
+     "node": "file:recording",
+     "word": 464
+    }
+   ]
+  },
+  {
+   "id": "d19",
+   "from": {
+    "node": "file:recording",
+    "word": 480
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 493
+   },
+   "depth": "full",
+   "part": {
+    "part": "media",
+    "source": {
+     "node": "file:footage-vendor",
+     "version": 1
+    },
+    "moving": true,
+    "from": 0,
+    "fit": "full",
+    "caption": "छोटा business चलाना भी इज़्ज़त का काम है"
+   },
+   "cues": []
+  },
+  {
+   "id": "d21",
+   "from": {
+    "node": "file:recording",
+    "word": 519
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 533
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "पहली वजह",
+    "text": "माल बिक गया",
+    "close": "पैसा समय पर नहीं आया",
+    "items": [],
+    "motif": "ledger"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 519
+    },
+    {
+     "node": "file:recording",
+     "word": 521
+    },
+    {
+     "node": "file:recording",
+     "word": 526
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "from": {
+    "node": "file:recording",
+    "word": 539
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 554
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "दूसरों के पास अटका हुआ",
+    "text": "₹8 लाख करोड़+",
+    "close": "",
+    "items": [],
+    "motif": "ledger"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 541
+    },
+    {
+     "node": "file:recording",
+     "word": 543
+    },
+    {
+     "node": "file:recording",
+     "word": 543
+    }
+   ]
+  },
+  {
+   "id": "d24",
+   "from": {
+    "node": "file:recording",
+    "word": 569
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 581
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "दूसरी वजह",
+    "text": "ब्याज",
+    "close": "काम चलाने के लिए कर्ज़",
+    "items": [],
+    "motif": "locked"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 569
+    },
+    {
+     "node": "file:recording",
+     "word": 572
+    },
+    {
+     "node": "file:recording",
+     "word": 572
+    }
+   ]
+  },
+  {
+   "id": "d25",
+   "from": {
+    "node": "file:recording",
+    "word": 582
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 609
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "कर्ज़ ₹10 लाख, ब्याज 20%",
+    "text": "₹2 लाख",
+    "close": "साल का सिर्फ ब्याज",
+    "items": [],
+    "motif": "coins"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 587
+    },
+    {
+     "node": "file:recording",
+     "word": 597
+    },
+    {
+     "node": "file:recording",
+     "word": 601
+    }
+   ]
+  },
+  {
+   "id": "d26",
+   "from": {
+    "node": "file:recording",
+    "word": 620
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 646
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "dots",
+    "title": "SIDBI survey: bank के बाहर से उधार",
+    "unit": "",
+    "points": [
+     {
+      "label": "bank के बाहर से",
+      "value": 12
+     },
+     {
+      "label": "छोटे business",
+      "value": 100
+     }
+    ],
+    "mark": 0
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 632
+    },
+    {
+     "node": "file:recording",
+     "word": 637
+    }
+   ]
+  },
+  {
+   "id": "d27",
+   "from": {
+    "node": "file:recording",
+    "word": 658
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 676
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "जो कमाई company को बड़ा करती",
+    "text": "ब्याज में निकल गई",
+    "close": "",
+    "items": [],
+    "motif": "coins"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 658
+    },
+    {
+     "node": "file:recording",
+     "word": 668
+    },
+    {
+     "node": "file:recording",
+     "word": 668
+    }
+   ]
+  },
+  {
+   "id": "d29",
+   "from": {
+    "node": "file:recording",
+    "word": 711
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 752
+   },
+   "depth": "front",
+   "part": {
+    "part": "list",
+    "title": "पैसा लगाने से पहले देखिए",
+    "rows": [
+     {
+      "text": "पैसा समय पर आ रहा है?",
+      "mark": "number"
+     },
+     {
+      "text": "कमाई का कितना हिस्सा ब्याज में?",
+      "mark": "number"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 733
+    },
+    {
+     "node": "file:recording",
+     "word": 743
+    }
+   ]
+  },
+  {
+   "id": "d32",
+   "from": {
+    "node": "file:recording",
+    "word": 787
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 807
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "आप देते हैं",
+    "text": "Company का हिस्सा",
+    "close": "लोग पैसा लगाते हैं",
+    "items": [],
+    "motif": "handshake"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 787
+    },
+    {
+     "node": "file:recording",
+     "word": 790
+    },
+    {
+     "node": "file:recording",
+     "word": 802
+    }
+   ]
+  },
+  {
+   "id": "d33",
+   "from": {
+    "node": "file:recording",
+    "word": 808
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 847
+   },
+   "depth": "front",
+   "part": {
+    "part": "list",
+    "title": "Partner, उधार नहीं",
+    "rows": [
+     {
+      "text": "हर महीने ब्याज नहीं",
+      "mark": "tick"
+     },
+     {
+      "text": "Company बढ़ेगी: उनका भी फायदा",
+      "mark": "tick"
+     },
+     {
+      "text": "नहीं बढ़ी: नुकसान भी साथ",
+      "mark": "tick"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 822
+    },
+    {
+     "node": "file:recording",
+     "word": 830
+    },
+    {
+     "node": "file:recording",
+     "word": 839
+    }
+   ]
+  },
+  {
+   "id": "d34",
+   "from": {
+    "node": "file:recording",
+    "word": 848
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 869
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "पहली बार आम लोगों को share बेचना",
+    "text": "IPO",
+    "close": "",
+    "items": [],
+    "motif": "bell"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 849
+    },
+    {
+     "node": "file:recording",
+     "word": 862
+    },
+    {
+     "node": "file:recording",
+     "word": 862
+    }
+   ]
+  },
+  {
+   "id": "d36",
+   "from": {
+    "node": "file:recording",
+    "word": 881
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 900
+   },
+   "depth": "front",
+   "part": {
+    "part": "chips",
+    "items": [
+     {
+      "text": "Company बड़ी होती है",
+      "icon": "up"
+     },
+     {
+      "text": "पैसा मिलता है",
+      "icon": "money"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 887
+    },
+    {
+     "node": "file:recording",
+     "word": 893
+    }
+   ]
+  },
+  {
+   "id": "d38",
+   "from": {
+    "node": "file:recording",
+    "word": 912
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 930
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "dots",
+    "title": "Stock market में listed: लगभग 6,000",
+    "unit": "",
+    "points": [
+     {
+      "label": "listed",
+      "value": 3
+     },
+     {
+      "label": "companies",
+      "value": 1000
+     }
+    ],
+    "mark": 0
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 918
+    },
+    {
+     "node": "file:recording",
+     "word": 923
+    }
+   ]
+  },
+  {
+   "id": "d40",
+   "from": {
+    "node": "file:recording",
+    "word": 977
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 985
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "छोटी companies के लिए",
+    "text": "SME IPO",
+    "close": "",
+    "items": [],
+    "motif": "sapling"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 977
+    },
+    {
+     "node": "file:recording",
+     "word": 977
+    },
+    {
+     "node": "file:recording",
+     "word": 978
+    }
+   ]
+  },
+  {
+   "id": "d41",
+   "from": {
+    "node": "file:recording",
+    "word": 986
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1010
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "पिछले financial year में",
+    "text": "259 SME IPO",
+    "close": "₹11,000 करोड़+ मिलकर जुटाए",
+    "items": [],
+    "motif": "exchange"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 986
+    },
+    {
+     "node": "file:recording",
+     "word": 992
+    },
+    {
+     "node": "file:recording",
+     "word": 1004
+    }
+   ]
+  },
+  {
+   "id": "d42",
+   "from": {
+    "node": "file:recording",
+    "word": 1018
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1036
+   },
+   "depth": "front",
+   "part": {
+    "part": "word",
+    "text": "सच में कमा रही है?",
+    "lead": "पहले साबित करो"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1019
+    },
+    {
+     "node": "file:recording",
+     "word": 1026
+    }
+   ]
+  },
+  {
+   "id": "d43",
+   "from": {
+    "node": "file:recording",
+    "word": 1048
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1072
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "dots",
+    "title": "इस साल के SME IPO",
+    "unit": "",
+    "points": [
+     {
+      "label": "पहले दिन नुकसान में",
+      "value": 78
+     },
+     {
+      "label": "SME IPO",
+      "value": 174
+     }
+    ],
+    "mark": 0
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1055
+    },
+    {
+     "node": "file:recording",
+     "word": 1064
+    }
+   ]
+  },
+  {
+   "id": "d45",
+   "from": {
+    "node": "file:recording",
+    "word": 1083
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1095
+   },
+   "depth": "front",
+   "part": {
+    "part": "word",
+    "text": "सिर्फ नाम सुनकर पैसा मत लगाइए",
+    "lead": ""
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1083
+    },
+    {
+     "node": "file:recording",
+     "word": 1088
+    }
+   ]
+  },
+  {
+   "id": "d46",
+   "from": {
+    "node": "file:recording",
+    "word": 1112
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1121
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "आपकी मेहनत की कमाई है। समझकर लगाइए।",
+    "by": ""
+   },
+   "cues": []
+  },
+  {
+   "id": "d48",
+   "from": {
+    "node": "file:recording",
+    "word": 1149
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1176
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "bars",
+    "title": "1 GB mobile data",
+    "unit": "₹",
+    "points": [
+     {
+      "label": "2014",
+      "value": 269
+     },
+     {
+      "label": "आज",
+      "value": 8
+     }
+    ],
+    "mark": 1
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1158
+    },
+    {
+     "node": "file:recording",
+     "word": 1168
+    }
+   ]
+  },
+  {
+   "id": "d49",
+   "from": {
+    "node": "file:recording",
+    "word": 1177
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1188
+   },
+   "depth": "front",
+   "part": {
+    "part": "chips",
+    "items": [
+     {
+      "text": "नई technology",
+      "icon": "bolt"
+     },
+     {
+      "text": "ज़बरदस्त मुकाबला",
+      "icon": "fire"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1178
+    },
+    {
+     "node": "file:recording",
+     "word": 1184
+    }
+   ]
+  },
+  {
+   "id": "d50",
+   "from": {
+    "node": "file:recording",
+    "word": 1211
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1221
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "दूसरे देशों पर",
+    "text": "निर्भरता कम",
+    "close": "",
+    "items": [],
+    "motif": "ship"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1211
+    },
+    {
+     "node": "file:recording",
+     "word": 1213
+    },
+    {
+     "node": "file:recording",
+     "word": 1215
+    }
+   ]
+  },
+  {
+   "id": "d51",
+   "from": {
+    "node": "file:recording",
+    "word": 1222
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1247
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "bars",
+    "title": "China के साथ व्यापार",
+    "unit": " billion $",
+    "points": [
+     {
+      "label": "खरीदा",
+      "value": 132
+     },
+     {
+      "label": "बेचा",
+      "value": 19
+     }
+    ],
+    "mark": 0
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1229
+    },
+    {
+     "node": "file:recording",
+     "word": 1240
+    }
+   ]
+  },
+  {
+   "id": "d53",
+   "from": {
+    "node": "file:recording",
+    "word": 1272
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1280
+   },
+   "depth": "full",
+   "part": {
+    "part": "media",
+    "source": {
+     "node": "file:footage-workers",
+     "version": 1
+    },
+    "moving": true,
+    "from": 0,
+    "fit": "full",
+    "caption": "रोज़गार: सबसे ज़रूरी बात"
+   },
+   "cues": []
+  },
+  {
+   "id": "d54",
+   "from": {
+    "node": "file:recording",
+    "word": 1281
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1295
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "छोटे बड़े business देते हैं",
+    "text": "32 करोड़+",
+    "close": "लोगों को काम",
+    "items": [],
+    "motif": "workers"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1282
+    },
+    {
+     "node": "file:recording",
+     "word": 1282
+    },
+    {
+     "node": "file:recording",
+     "word": 1286
+    }
+   ]
+  },
+  {
+   "id": "d57",
+   "from": {
+    "node": "file:recording",
+    "word": 1330
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1338
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "नौकरी तभी बढ़ेगी, जब नौकरी देने वाले बढ़ेंगे।",
+    "by": ""
+   },
+   "cues": []
+  },
+  {
+   "id": "d58",
+   "from": {
+    "node": "file:recording",
+    "word": 1346
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1370
+   },
+   "depth": "full",
+   "part": {
+    "part": "chart",
+    "kind": "bars",
+    "title": "GDP में manufacturing का हिस्सा",
+    "unit": "%",
+    "points": [
+     {
+      "label": "आज",
+      "value": 17
+     },
+     {
+      "label": "2035 का लक्ष्य",
+      "value": 25
+     }
+    ],
+    "mark": 1
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1350
+    },
+    {
+     "node": "file:recording",
+     "word": 1363
+    }
+   ]
+  },
+  {
+   "id": "d59",
+   "from": {
+    "node": "file:recording",
+    "word": 1372
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1386
+   },
+   "depth": "full",
+   "part": {
+    "part": "media",
+    "source": {
+     "node": "file:footage-factory",
+     "version": 1
+    },
+    "moving": true,
+    "from": 0,
+    "fit": "full",
+    "caption": "इस series का focus: Manufacturing"
+   },
+   "cues": []
+  },
+  {
+   "id": "d61",
+   "from": {
+    "node": "file:recording",
+    "word": 1421
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1430
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "कल की बड़ी companies आज छोटी ही होंगी।",
+    "by": ""
+   },
+   "cues": []
+  },
+  {
+   "id": "d62",
+   "from": {
+    "node": "file:recording",
+    "word": 1444
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1457
+   },
+   "depth": "full",
+   "part": {
+    "part": "media",
+    "source": {
+     "node": "file:footage-street",
+     "version": 1
+    },
+    "moving": true,
+    "from": 60,
+    "fit": "full",
+    "caption": "150 करोड़ लोगों का हिंदुस्तान"
+   },
+   "cues": []
+  },
+  {
+   "id": "d64",
+   "from": {
+    "node": "file:recording",
+    "word": 1488
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1513
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "मैं बिहार से हूँ",
+    "text": "बोध गया",
+    "close": "ससुराल: रायबरेली, उत्तर प्रदेश",
+    "items": [],
+    "motif": "temple"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1488
+    },
+    {
+     "node": "file:recording",
+     "word": 1489
+    },
+    {
+     "node": "file:recording",
+     "word": 1499
+    }
+   ]
+  },
+  {
+   "id": "d65",
+   "from": {
+    "node": "file:recording",
+    "word": 1521
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1545
+   },
+   "depth": "front",
+   "part": {
+    "part": "list",
+    "title": "बचपन से एक ही बात",
+    "rows": [
+     {
+      "text": "Engineering कर लो",
+      "mark": "tick"
+     },
+     {
+      "text": "Medical कर लो",
+      "mark": "tick"
+     },
+     {
+      "text": "अच्छी नौकरी पकड़ लो",
+      "mark": "tick"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1529
+    },
+    {
+     "node": "file:recording",
+     "word": 1532
+    },
+    {
+     "node": "file:recording",
+     "word": 1537
+    }
+   ]
+  },
+  {
+   "id": "d66",
+   "from": {
+    "node": "file:recording",
+    "word": 1555
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1570
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "नौकरी के लिए",
+    "text": "घर छोड़ना पड़ा",
+    "close": "",
+    "items": [],
+    "motif": "suitcase"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1555
+    },
+    {
+     "node": "file:recording",
+     "word": 1561
+    },
+    {
+     "node": "file:recording",
+     "word": 1561
+    }
+   ]
+  },
+  {
+   "id": "d68",
+   "from": {
+    "node": "file:recording",
+    "word": 1602
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1622
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "अगर छोटे शहरों में भी",
+    "text": "Companies होतीं?",
+    "close": "",
+    "items": [],
+    "motif": "factory"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1602
+    },
+    {
+     "node": "file:recording",
+     "word": 1609
+    },
+    {
+     "node": "file:recording",
+     "word": 1609
+    }
+   ]
+  },
+  {
+   "id": "d69",
+   "from": {
+    "node": "file:recording",
+    "word": 1654
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1674
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "जिस दिन आप में से किसी का",
+    "text": "IPO आएगा",
+    "close": "मैं apply करूँगा",
+    "items": [],
+    "motif": "bell"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1654
+    },
+    {
+     "node": "file:recording",
+     "word": 1662
+    },
+    {
+     "node": "file:recording",
+     "word": 1667
+    }
+   ]
+  },
+  {
+   "id": "d71",
+   "from": {
+    "node": "file:recording",
+    "word": 1727
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1746
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "गाँव के school teacher के बेटे",
+    "text": "धीरूभाई अंबानी",
+    "close": "Petrol pump पर भी काम किया",
+    "items": [],
+    "motif": "pump"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1730
+    },
+    {
+     "node": "file:recording",
+     "word": 1727
+    },
+    {
+     "node": "file:recording",
+     "word": 1737
+    }
+   ]
+  },
+  {
+   "id": "d72",
+   "from": {
+    "node": "file:recording",
+    "word": 1747
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1762
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "School teacher के बेटे",
+    "text": "नारायण मूर्ति",
+    "close": "घर में 8 भाई-बहन",
+    "items": [],
+    "motif": "school"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1750
+    },
+    {
+     "node": "file:recording",
+     "word": 1747
+    },
+    {
+     "node": "file:recording",
+     "word": 1754
+    }
+   ]
+  },
+  {
+   "id": "d73",
+   "from": {
+    "node": "file:recording",
+    "word": 1763
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1789
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "किसान के बेटे",
+    "text": "करसनभाई पटेल",
+    "close": "Cycle पर घर-घर detergent",
+    "items": [
+     {
+      "text": "Nirma",
+      "icon": "star"
+     }
+    ],
+    "motif": "bicycle"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1770
+    },
+    {
+     "node": "file:recording",
+     "word": 1767
+    },
+    {
+     "node": "file:recording",
+     "word": 1779
+    },
+    {
+     "node": "file:recording",
+     "word": 1764
+    }
+   ]
+  },
+  {
+   "id": "d75",
+   "from": {
+    "node": "file:recording",
+    "word": 1832
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1842
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "शुरुआत वहीं से की, जहाँ खड़े थे।",
+    "by": ""
+   },
+   "cues": []
+  },
+  {
+   "id": "d77",
+   "from": {
+    "node": "file:recording",
+    "word": 1900
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1921
+   },
+   "depth": "front",
+   "part": {
+    "part": "list",
+    "title": "मेहनत दोनों में",
+    "rows": [
+     {
+      "text": "अच्छी नौकरी पाना",
+      "mark": "number"
+     },
+     {
+      "text": "अच्छी company बनाना",
+      "mark": "number"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1901
+    },
+    {
+     "node": "file:recording",
+     "word": 1909
+    }
+   ]
+  },
+  {
+   "id": "d78",
+   "from": {
+    "node": "file:recording",
+    "word": 1930
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1938
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "नौकरी ढूँढने वाले नहीं, नौकरी देने वाले बनें।",
+    "by": ""
+   },
+   "cues": []
+  },
+  {
+   "id": "d79",
+   "from": {
+    "node": "file:recording",
+    "word": 1939
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 1962
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "एक इंसान से शुरू",
+    "text": "हज़ारों को नौकरी",
+    "close": "",
+    "items": [
+     {
+      "text": "1 इंसान",
+      "icon": "user"
+     },
+     {
+      "text": "10 लोग",
+      "icon": "users"
+     },
+     {
+      "text": "IPO",
+      "icon": "bell"
+     }
+    ],
+    "motif": "sapling"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1940
+    },
+    {
+     "node": "file:recording",
+     "word": 1956
+    },
+    {
+     "node": "file:recording",
+     "word": 1956
+    },
+    {
+     "node": "file:recording",
+     "word": 1940
+    },
+    {
+     "node": "file:recording",
+     "word": 1945
+    },
+    {
+     "node": "file:recording",
+     "word": 1950
+    }
+   ]
+  },
+  {
+   "id": "d81",
+   "from": {
+    "node": "file:recording",
+    "word": 1998
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2011
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "क्या आप भी देखते हैं",
+    "text": "अपनी company का सपना?",
+    "close": "",
+    "items": [],
+    "motif": "planting"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 1998
+    },
+    {
+     "node": "file:recording",
+     "word": 2003
+    },
+    {
+     "node": "file:recording",
+     "word": 2003
+    }
+   ]
+  },
+  {
+   "id": "d82",
+   "from": {
+    "node": "file:recording",
+    "word": 2028
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2035
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "अपने सपने को अंदर दबाकर मत रखिए।",
+    "by": ""
+   },
+   "cues": []
+  },
+  {
+   "id": "d83",
+   "from": {
+    "node": "file:recording",
+    "word": 2037
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2050
+   },
+   "depth": "full",
+   "part": {
+    "part": "end",
+    "text": "अपना सपना लिखिए",
+    "action": "Comment कीजिए",
+    "motif": "ledger"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 2038
+    },
+    {
+     "node": "file:recording",
+     "word": 2042
+    }
+   ]
+  },
+  {
+   "id": "d86",
+   "from": {
+    "node": "file:recording",
+    "word": 2111
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2137
+   },
+   "depth": "front",
+   "part": {
+    "part": "chips",
+    "items": [
+     {
+      "text": "Idea",
+      "icon": "idea"
+     },
+     {
+      "text": "हुनर",
+      "icon": "gear"
+     },
+     {
+      "text": "पैसा",
+      "icon": "money"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 2115
+    },
+    {
+     "node": "file:recording",
+     "word": 2121
+    },
+    {
+     "node": "file:recording",
+     "word": 2128
+    }
+   ]
+  },
+  {
+   "id": "d89",
+   "from": {
+    "node": "file:recording",
+    "word": 2177
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2192
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "अगले video में",
+    "text": "राकेश",
+    "close": "मानेसर की factory में नौकरी",
+    "items": [],
+    "motif": "factory"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 2177
+    },
+    {
+     "node": "file:recording",
+     "word": 2180
+    },
+    {
+     "node": "file:recording",
+     "word": 2184
+    }
+   ]
+  },
+  {
+   "id": "d90",
+   "from": {
+    "node": "file:recording",
+    "word": 2193
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2211
+   },
+   "depth": "full",
+   "part": {
+    "part": "moment",
+    "lead": "एक दिन हिम्मत करके",
+    "text": "छोटा सा shed",
+    "close": "किराए पर",
+    "items": [],
+    "motif": "shed"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 2193
+    },
+    {
+     "node": "file:recording",
+     "word": 2201
+    },
+    {
+     "node": "file:recording",
+     "word": 2203
+    }
+   ]
+  },
+  {
+   "id": "d91",
+   "from": {
+    "node": "file:recording",
+    "word": 2214
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2238
+   },
+   "depth": "front",
+   "part": {
+    "part": "list",
+    "title": "पहले ही कदम पर सवाल",
+    "rows": [
+     {
+      "text": "Company बनाएँ कैसे?",
+      "mark": "number"
+     },
+     {
+      "text": "पहला पैसा कहाँ से लाएँ?",
+      "mark": "number"
+     }
+    ]
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 2228
+    },
+    {
+     "node": "file:recording",
+     "word": 2233
+    }
+   ]
+  },
+  {
+   "id": "d92",
+   "from": {
+    "node": "file:recording",
+    "word": 2253
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2268
+   },
+   "depth": "full",
+   "part": {
+    "part": "end",
+    "text": "ये मेरा वादा है",
+    "action": "Subscribe कर लीजिए",
+    "motif": "bell"
+   },
+   "cues": [
+    {
+     "node": "file:recording",
+     "word": 2255
+    },
+    {
+     "node": "file:recording",
+     "word": 2258
+    }
+   ]
+  },
+  {
+   "id": "d94",
+   "from": {
+    "node": "file:recording",
+    "word": 2295
+   },
+   "to": {
+    "node": "file:recording",
+    "word": 2304
+   },
+   "depth": "full",
+   "part": {
+    "part": "quote",
+    "text": "इस रास्ते पर मैं आपके साथ हूँ।",
+    "by": ""
+   },
+   "cues": []
+  }
+ ],
+ "accent": null,
+ "energy": "calm",
+ "preset": null,
+ "sounds": [],
+ "captions": "none",
+ "chapters": [
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 0
+   },
+   "title": "एक ही बात",
+   "motif": "chairs"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 253
+   },
+   "title": "दो कुर्सियाँ",
+   "motif": "chairs"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 390
+   },
+   "title": "Business कहाँ अटकते हैं?",
+   "motif": "locked"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 702
+   },
+   "title": "Investor की कुर्सी",
+   "motif": "coins"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 1123
+   },
+   "title": "हमें क्या मिलेगा?",
+   "motif": "sapling"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 1481
+   },
+   "title": "मेरी कहानी",
+   "motif": "school"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 1690
+   },
+   "title": "सब छोटे से शुरू हुए",
+   "motif": "bicycle"
+  },
+  {
+   "at": {
+    "node": "file:recording",
+    "word": 1989
+   },
+   "title": "अब आपकी बारी",
+   "motif": "factory"
+  }
+ ],
+ "ownCaptions": null
+}

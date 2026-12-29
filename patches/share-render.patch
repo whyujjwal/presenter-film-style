@@ -1,0 +1,36 @@
+diff --git a/crates/export/src/lib.rs b/crates/export/src/lib.rs
+index 3bc89c7..64bf376 100644
+--- a/crates/export/src/lib.rs
++++ b/crates/export/src/lib.rs
+@@ -112,8 +112,17 @@ pub fn export(job: &Job, renderer: &dyn Renderer, on: &mut dyn FnMut(Progress) -
+     let missing: Vec<&Block> = blocks
+         .iter()
+         .filter(|b| !place(b).exists() && seen.insert(&b.fingerprint))
++        .enumerate()
++        // SHARE=0/3 draws every third part, so that several can work side by side.
++        .filter(|(i, _)| {
++            std::env::var("SHARE")
++                .ok()
++                .and_then(|v| v.split_once('/').and_then(|(k, n)| Some((k.parse::<usize>().ok()?, n.parse::<usize>().ok()?))))
++                .is_none_or(|(k, n)| i % n.max(1) == k)
++        })
++        .map(|(_, b)| b)
+         .collect();
+-    let reused = blocks.len() - missing.len();
++    let reused = blocks.len().saturating_sub(missing.len());
+     let drawn = missing.len();
+     let news = |drawn, block| Progress {
+         drawn,
+diff --git a/crates/export/src/renderer.rs b/crates/export/src/renderer.rs
+index 34c5ced..d55ed21 100644
+--- a/crates/export/src/renderer.rs
++++ b/crates/export/src/renderer.rs
+@@ -54,7 +54,7 @@ impl Local {
+         Self {
+             node: node.into(),
+             cli: cli.into(),
+-            concurrency: (cores / 2).max(1),
++            concurrency: std::env::var("PAGES").ok().and_then(|v| v.parse().ok()).unwrap_or((cores / 2).max(1)),
+         }
+     }
+ }
