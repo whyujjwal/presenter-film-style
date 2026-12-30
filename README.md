@@ -125,4 +125,4 @@ A long 4K render takes hours in one go. Three workers side by side are quicker: 
 
 The recording, the finished film and the stock clips. The clips may be used in a film but not handed on as files, so [example/credits.txt](example/credits.txt) links to them instead.
 
-Keep this repo private: the example holds the whole transcript and pictures of the presenter.
+The program that draws the film, comet-edits, is a private repo for now, so the timeline and render steps need access to it. The style rules, prompts, drawings, music and thumbnail steps work without it.
